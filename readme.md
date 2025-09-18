@@ -41,6 +41,11 @@ car-price-prediction/
 │-- README.md             # Project documentation
 │-- requirements.txt      # Project required dependencies
 
+🚀 Live Demo  
+
+You can try the project here:  
+[Car Price Prediction & EDA Dashboard](https://car-price-prediction-gqbhdxpmew6gj5mref6frd.streamlit.app/)
+
 How to Run
 
 1️⃣ Clone the repository:
